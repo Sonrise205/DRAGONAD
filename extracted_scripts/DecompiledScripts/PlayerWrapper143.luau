@@ -1,0 +1,11 @@
+local l_ReplicatedStorage_0 = game:GetService("ReplicatedStorage");
+local _ = require(script.Parent.PlayerData);
+local _ = require(script.Parent.PlayerGui);
+local l_Sonar_0 = require(l_ReplicatedStorage_0:WaitForChild("Sonar"));
+local _ = l_Sonar_0("AlertTypes");
+local _ = l_Sonar_0("Maid");
+local _ = l_Sonar_0("Promise");
+local _ = l_Sonar_0("PromiseQueue");
+local _ = l_Sonar_0("Signal");
+local _ = l_Sonar_0("Octree");
+return nil;
