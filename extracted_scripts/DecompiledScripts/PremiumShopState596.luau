@@ -1,0 +1,16 @@
+local v0 = {};
+local l_ReplicatedStorage_0 = game:GetService("ReplicatedStorage");
+local l_Sonar_0 = require(l_ReplicatedStorage_0:WaitForChild("Sonar"));
+local v3 = l_Sonar_0("Maid");
+local v4 = l_Sonar_0("State");
+local v5 = l_Sonar_0("Signal");
+v0.GiftingEnabled = v4(true);
+v0.HasNewBundle = v4(false);
+v0.Preloaded = v4(false);
+v0.ProductsEnabled = v4(true);
+v0.ReturnFrame = v4(nil);
+v0.SelectedBundle = v4(nil);
+v0.BundlesUpdated = v5.new();
+v0.ComingSoonStatusChanged = v5.new();
+v0.OpenMaid = v3.new();
+return v0;
