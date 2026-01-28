@@ -1,0 +1,31 @@
+local v0 = require(game:GetService("ReplicatedStorage"):WaitForChild("Nevermore"))("Spritesheet");
+local v1 = setmetatable({}, v0);
+v1.ClassName = "Light";
+v1.__index = v1;
+v1.new = function() --[[ Line: 9 ]] --[[ Name: new ]]
+    -- upvalues: v0 (copy), v1 (copy)
+    local v2 = setmetatable(v0.new("rbxassetid://408462759"), v1);
+    v2:AddSprite("ButtonX", Vector2.new(318, 481), Vector2.new(95, 95));
+    v2:AddSprite("ButtonY", Vector2.new(500, 587), Vector2.new(95, 95));
+    v2:AddSprite("ButtonA", Vector2.new(308, 587), Vector2.new(95, 95));
+    v2:AddSprite("ButtonB", Vector2.new(510, 481), Vector2.new(95, 95));
+    v2:AddSprite("ButtonR1", Vector2.new(0, 416), Vector2.new(115, 64));
+    v2:AddSprite("ButtonL1", Vector2.new(116, 416), Vector2.new(115, 64));
+    v2:AddSprite("ButtonR2", Vector2.new(616, 0), Vector2.new(105, 115));
+    v2:AddSprite("ButtonL2", Vector2.new(616, 328), Vector2.new(105, 115));
+    v2:AddSprite("ButtonR3", Vector2.new(616, 550), Vector2.new(105, 105));
+    v2:AddSprite("ButtonL3", Vector2.new(616, 116), Vector2.new(105, 105));
+    v2:AddSprite("ButtonSelect", Vector2.new(404, 587), Vector2.new(95, 95));
+    v2:AddSprite("DPadLeft", Vector2.new(616, 444), Vector2.new(105, 105));
+    v2:AddSprite("DPadRight", Vector2.new(0, 587), Vector2.new(105, 105));
+    v2:AddSprite("DPadUp", Vector2.new(616, 222), Vector2.new(105, 105));
+    v2:AddSprite("DPadDown", Vector2.new(212, 481), Vector2.new(105, 105));
+    v2:AddSprite("Thumbstick1", Vector2.new(0, 481), Vector2.new(105, 105));
+    v2:AddSprite("Thumbstick2", Vector2.new(106, 587), Vector2.new(105, 105));
+    v2:AddSprite("DPad", Vector2.new(106, 481), Vector2.new(105, 105));
+    v2:AddSprite("Controller", Vector2.new(0, 0), Vector2.new(615, 415));
+    v2:AddSprite("RotateThumbstick1", Vector2.new(414, 481), Vector2.new(95, 95));
+    v2:AddSprite("RotateThumbstick2", Vector2.new(212, 587), Vector2.new(95, 95));
+    return v2;
+end;
+return v1;

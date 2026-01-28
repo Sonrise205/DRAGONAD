@@ -1,0 +1,22 @@
+return {
+    Chain = require(script.Chain), 
+    Concat = require(script.Concat), 
+    Equals = require(script.Equals), 
+    Filter = require(script.Filter), 
+    Find = require(script.Find), 
+    FindEntryWhere = require(script.FindEntryWhere), 
+    FindLast = require(script.FindLast), 
+    FindWhere = require(script.FindWhere), 
+    Flatten = require(script.Flatten), 
+    Includes = require(script.Includes), 
+    Insert = require(script.Insert), 
+    Is = require(script.Is), 
+    IsEmpty = require(script.IsEmpty), 
+    Map = require(script.Map), 
+    MapFiltered = require(script.MapFiltered), 
+    None = require(script.None), 
+    Reverse = require(script.Reverse), 
+    Shift = require(script.Shift), 
+    Shuffle = require(script.Shuffle), 
+    Slice = require(script.Slice)
+};

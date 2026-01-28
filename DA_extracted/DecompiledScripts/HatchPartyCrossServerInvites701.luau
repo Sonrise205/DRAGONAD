@@ -1,0 +1,10 @@
+local v0 = {};
+local l_ReplicatedStorage_0 = game:GetService("ReplicatedStorage");
+local l_Sonar_0 = require(l_ReplicatedStorage_0:WaitForChild("Sonar"));
+local _ = l_Sonar_0("NotificationsClient");
+local v4 = l_Sonar_0("PlayerWrapper");
+local _ = l_Sonar_0("RequestsClient");
+local _ = l_Sonar_0("Constants");
+local _ = game:GetService("Players").LocalPlayer;
+local _ = v4.GetClient();
+return v0;

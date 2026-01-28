@@ -1,0 +1,27 @@
+return {
+    {
+        "C18E1B", 
+        "F2AD0C", 
+        "F9E255"
+    }, 
+    {
+        "AFAFAF", 
+        "D0CFD7", 
+        "EAEDEF"
+    }, 
+    {
+        "6A7185", 
+        "1F1A23", 
+        "EAEDEF"
+    }, 
+    {
+        "B2560D", 
+        "7B3C1D", 
+        "FFB576"
+    }, 
+    {
+        "CC6F6F", 
+        "FCC4AD", 
+        "9A534D"
+    }
+};
